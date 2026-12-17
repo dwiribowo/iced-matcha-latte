@@ -1,13 +1,14 @@
 import os
 
 TEXT = (
-    "Perfect Iced Matcha Latte: Sift 4 g ceremonial matcha into a bowl, add "
-    "40 g water at 75C, and whisk in a fast W motion for 20 seconds until "
-    "frothy with no lumps. Whisk in 12 g honey or sugar syrup. Fill a tall "
-    "glass with ice, pour in 170 g cold milk, then pour the matcha slowly "
-    "over the ice so it floats in a green layer. Stir before drinking. "
-    "Tip: keep the water at 75C, never boiling — hotter water turns matcha "
-    "bitter, and a 1:10 matcha-to-water whisk makes it smooth, not gritty."
+    "Iced Matcha Latte: Sift 4 g ceremonial matcha into a bowl, add "
+    "40 g water at 75C, and whisk in a W motion for 20 seconds until "
+    "frothy and lump-free. Whisk in 12 g honey or sugar syrup while warm so "
+    "it dissolves fully. Fill a tall glass with ice, pour in 170 g cold "
+    "milk, then drizzle the matcha slowly over the ice (or a spoon) so it "
+    "floats as a green layer. Stir before drinking. Tip: never use boiling "
+    "water — 75C and a 1:10 matcha-to-water whisk keep it sweet and smooth, "
+    "not bitter or gritty."
 )
 
 os.makedirs("/output", exist_ok=True)
